@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+@media only screen and (max-width: 600px) {
+  .nav-ul {
+    display: none;
+  }
+  .nav-button {
+    display: none;
+  }
+  .start-section {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 8px;
+    align-items: center;
+    height: 50vh;
+    padding: 10px;
+  }
+  .section-card {
+    margin: 8px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    overflow: auto;
+  }
+  footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 20vh;
+    background: #000;
+  }
+  .ul-footer {
+    display: flex;
+
+    gap: 8px;
+    list-style: none;
+  }
+  .mnue {
+    color: aliceblue;
+  }
+  .img-logo {
+    width: 8%;
+  }
+}
+@media only screen and (min-width: 600px) {
+  .nav-ul {
+    display: flex;
+    gap: 30%;
+    list-style: none;
+  }
+  .nav-button {
+    width: 8%;
+    height: 3vh;
+    background-color: rgb(114, 211, 17);
+    border-radius: 8px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    border: none;
+  }
+  .start-section {
+    display: flex;
+    align-items: center;
+    height: 50vh;
+    padding: 10px;
+  }
+  .section-card {
+    margin: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    overflow: auto;
+  }
+  footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 20vh;
+    background: #000;
+  }
+  .ul-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+  }
+  .mnue {
+    display: none;
+    color: aliceblue;
+  }
+  .img-logo {
+    width: 4%;
+  }
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: darkorchid;
+  padding: 20px;
+}
+
+li {
+  color: aliceblue;
+  font-size: large;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+a {
+  text-decoration: none;
+}
+
+.img-start-section {
+  width: 50%;
+  height: 30vh;
+  border-radius: 20px;
+}
+.start-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+p {
+  text-align: center;
+}
+.button-section {
+  background-color: black;
+  color: white;
+  width: 12%;
+  height: 3vh;
+  border: none;
+  border-radius: 8px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.second-section {
+  display: flex;
+  background-color: darkgray;
+  padding: 8px;
+  height: 20vh;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  padding: 8px;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: black;
+  width: 20%;
+}
+.text-card {
+  color: white;
+}
+
+.li-footer {
+  font-size: smaller;
+}
+.div-input {
+  display: flex;
+  gap: 2px;
+}
+.input {
+  width: 160px;
+  height: 30px;
+  padding: 4px;
+  border-radius: 16px;
+}
+.submit {
+  border-radius: 6px;
+  width: 20%;
+}
